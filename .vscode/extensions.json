@@ -1,0 +1,8 @@
+{
+  // PlatformIO is required. Copilot and Claude Code are optional AI helpers.
+  "recommendations": [
+    "platformio.platformio-ide",
+    "github.copilot",
+    "anthropic.claude-code"
+  ]
+}

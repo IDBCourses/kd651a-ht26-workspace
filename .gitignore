@@ -1,0 +1,13 @@
+# PlatformIO build output and downloaded libraries
+.pio/
+
+# The zip we hand out to students
+*.zip
+
+# VS Code: keep only the extension recommendations
+.vscode/*
+!.vscode/extensions.json
+
+# macOS / Windows clutter
+.DS_Store
+Thumbs.db
